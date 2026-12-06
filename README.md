@@ -11,5 +11,5 @@ Ergast-style tables, 1950 to the 2026 Mexico City GP (1,168 races). All CSVs are
 ## Structure
 - `data/`: raw CSV files from Kaggle
 - `plots/`: saved figures
-- `interim_report.Rmd`: one-page interim report
-- `final_report.Rmd`: final report (knit to HTML for submission)
+- `reports/interim_report.pdf`: interim report (as submitted)
+- `F1_analysis.ipynb`: analysis notebook (Python)
